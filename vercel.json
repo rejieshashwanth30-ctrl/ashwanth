@@ -5,6 +5,7 @@
     { "source": "/startup", "destination": "/startup.html" },
     { "source": "/conversation", "destination": "/conversation.html" },
     { "source": "/projects", "destination": "/projects.html" },
+    { "source": "/projects/letjoin", "destination": "/project-letjoin" },
     { "source": "/projects/marrownode", "destination": "/project-marrownode" },
     { "source": "/projects/gitrium", "destination": "/project-gitrium" },
     { "source": "/projects/wiqn", "destination": "/project-wiqn" },

@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LetJoin — Student Collaboration &amp; Team Discovery Platform | Rejiesh Ashwanth</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="LetJoin is a student collaboration and team discovery platform built by Rejiesh Ashwanth to help SKCET students discover teammates, collaborate on projects, find opportunities, and connect.">
+  <meta name="keywords" content="LetJoin, SKCET, Student Collaboration Platform, Team Discovery, Team Rooms, PWA, React, Express, Neon PostgreSQL, Supabase Auth, Rejiesh Ashwanth">
+  <meta name="author" content="Rejiesh Ashwanth">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LetJoin — Student Collaboration &amp; Team Discovery Platform | Rejiesh Ashwanth">
+  <meta property="og:description" content="A student collaboration and discovery platform designed to reduce the friction of finding teammates, projects, and opportunities within the SKCET ecosystem.">
+  <meta property="og:image" content="assets/rejiesh-portrait.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Restrained Monochrome Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ====================================================================
+       NAVBAR
+       Sticky navbar with plain text wordmark & subtitle (unchanged)
+       ==================================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand" aria-label="Rejiesh Ashwanth Home">
+        <span class="brand-name">Rejiesh Ashwanth</span>
+        <span class="brand-role">Co-founder &amp; Indian Entrepreneur</span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="index.html#story" class="nav-link">Story</a>
+        <a href="startup.html" class="nav-link">Startup</a>
+        <a href="projects.html" class="nav-link active" aria-current="page">Projects</a>
+        <a href="index.html#education" class="nav-link">Education</a>
+        <a href="index.html#updates" class="nav-link">Updates</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/918870605699?text=Hi%20Rejiesh%2C%20I%20am%20interested%20in%20LetJoin%21"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn-nav-chat"
+           aria-label="Direct message on WhatsApp">
+          <span>Let’s Chat</span>
+        </a>
+
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobile-menu" class="mobile-menu" aria-label="Mobile Navigation Menu">
+      <a href="index.html#story" class="mobile-nav-link">Story</a>
+      <a href="startup.html" class="mobile-nav-link">Startup</a>
+      <a href="projects.html" class="mobile-nav-link active" aria-current="page">Projects</a>
+      <a href="index.html#education" class="mobile-nav-link">Education</a>
+      <a href="index.html#updates" class="mobile-nav-link">Updates</a>
+      <a href="index.html#contact" class="mobile-nav-link">Contact</a>
+      <a href="https://wa.me/918870605699?text=Hi%20Rejiesh%2C%20I%20am%20interested%20in%20LetJoin%21"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="btn-primary mobile-nav-chat">
+        Let’s Chat on WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Top Breadcrumb -->
+    <div class="projects-back-bar">
+      <div class="container">
+        <a href="projects.html" class="btn-back-home" aria-label="Return to Projects page">
+          <span aria-hidden="true">←</span>
+          <span>Back to Projects</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         HERO SECTION
+         Minimal, restrained editorial case-study introduction
+         ==================================================================== -->
+    <section class="project-detail-hero" aria-label="LetJoin Case Study Header">
+      <div class="container">
+        <div class="project-detail-header">
+          <div class="cs-hero-eyebrow">
+            <span class="cs-hero-index" aria-label="Project 01">01</span>
+            <span class="product-category">Collaboration Platform</span>
+          </div>
+          <h1 class="cs-hero-title">LETJOIN</h1>
+          <p class="cs-hero-subtitle">Student Collaboration &amp; Team Discovery Platform</p>
+          <p class="cs-hero-positioning">
+            LetJoin is a student-focused collaboration platform designed to make it easier for students to discover teammates, collaborate on projects, find opportunities, and connect with the right people within their college ecosystem.
+          </p>
+          <div class="hero-cta-group" style="margin-top: 1.5rem; margin-bottom: 0;">
+            <a href="https://www.letjoin.online/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn-primary"
+               aria-label="Visit LetJoin website (opens in new tab)">
+              <span>Visit LetJoin</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="projects.html" class="btn-secondary" aria-label="Back to Projects">
+              <span>Back to Projects</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CASE STUDY BODY
+         Main engineering narrative + sticky summary & section index sidebar
+         ==================================================================== -->
+    <section class="project-detail-body section-white" aria-label="LetJoin Engineering Case Study">
+      <div class="container">
+        <div class="project-detail-layout cs-layout">
+
+          <!-- Main Case Study Column -->
+          <div class="project-detail-main cs-main">
+
+            <!-- Engineering Positioning Strip -->
+            <div class="workflow-box reveal-on-scroll" style="margin-top: 0;">
+              <span class="workflow-label">Engineering Narrative</span>
+              <div class="workflow-sequence" role="list" aria-label="Engineering story progression">
+                <span class="workflow-step" role="listitem">Real Problem</span>
+                <span class="workflow-arrow" aria-hidden="true">→</span>
+                <span class="workflow-step" role="listitem">Product Idea</span>
+                <span class="workflow-arrow" aria-hidden="true">→</span>
+                <span class="workflow-step" role="listitem">System Design</span>
+                <span class="workflow-arrow" aria-hidden="true">→</span>
+                <span class="workflow-step" role="listitem">Implementation</span>
+                <span class="workflow-arrow" aria-hidden="true">→</span>
+                <span class="workflow-step" role="listitem">Security &amp; Validation</span>
+                <span class="workflow-arrow" aria-hidden="true">→</span>
+                <span class="workflow-step" role="listitem">Real-World Use</span>
+              </div>
+            </div>
+
+            <!-- 01: Project Overview -->
+            <article id="overview" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">01</span>
+                <h2 class="cs-section-title">Project Overview</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  LetJoin is a collaboration and discovery platform designed specifically for students inside a college ecosystem. Rather than relying entirely on scattered messaging threads and informal word of mouth, it brings core student collaboration workflows into one structured environment.
+                </p>
+                <p>
+                  Within LetJoin, authenticated students can:
+                </p>
+                <ul class="cs-list">
+                  <li>Discover potential teammates across departments and academic years</li>
+                  <li>Find students actively interested in collaboration</li>
+                  <li>Explore hackathon, project, research, startup, and competition opportunities</li>
+                  <li>Create and browse structured collaboration posts (Invites and Interested posts)</li>
+                  <li>View student profiles with skills, availability, and hackathon experience</li>
+                  <li>Connect directly through privacy-gated Call, WhatsApp, email, or in-app requests</li>
+                  <li>Participate in role-based team formation inside Team Rooms</li>
+                  <li>Receive relevant in-app notifications for team and post activity</li>
+                </ul>
+                <p>
+                  The platform is built around a straightforward goal: make student collaboration more accessible, structured, and discoverable without trying to act as a generic social network or replace everyday chat tools.
+                </p>
+              </div>
+            </article>
+
+            <!-- 02: Why I Built LetJoin -->
+            <article id="why-built" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">02</span>
+                <h2 class="cs-section-title">Why I Built LetJoin</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  Participating in college projects, hackathons, and technical initiatives regularly reveals the same practical barrier. Students frequently have ideas, competitions they want to enter, or time to contribute—but they do not always know:
+                </p>
+                <ul class="cs-list">
+                  <li>Who else is interested in the same kind of project</li>
+                  <li>Who has relevant skills or past hackathon experience</li>
+                  <li>Who is currently available and looking for teammates</li>
+                  <li>Where to discover active collaboration opportunities across departments</li>
+                  <li>How to efficiently reach out and start working with another student</li>
+                </ul>
+                <p>
+                  Existing communication channels quickly become fragmented. Students end up depending on WhatsApp groups, personal contacts, class groups, informal conversations, and multiple disconnected communities—where useful requests disappear under daily message traffic.
+                </p>
+                <p>
+                  The problem is not simply communication.
+                </p>
+              </div>
+              <div class="core-idea-card">
+                <span class="core-idea-label">The Deeper Problem</span>
+                <p class="core-idea-text">
+                  “How can students discover the right people and opportunities inside their own college ecosystem in a structured way?”
+                </p>
+              </div>
+              <div class="project-detail-prose">
+                <p>
+                  LetJoin was built to solve that discovery problem directly.
+                </p>
+              </div>
+            </article>
+
+            <!-- 03: The Problem -->
+            <article id="problem" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">03</span>
+                <h2 class="cs-section-title">The Problem</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  Inside a multi-department engineering campus, willingness to collaborate is rarely the bottleneck—visibility is. Students routinely encounter the same friction from opposite sides:
+                </p>
+                <ul class="cs-list">
+                  <li><strong>Project ideas with no teammates</strong> to complement the required skills</li>
+                  <li><strong>Hackathon opportunities with no team</strong> assembled before deadlines</li>
+                  <li><strong>Skills and experience with limited visibility</strong> outside a student’s own class</li>
+                  <li><strong>Interest in collaboration with no central discovery system</strong> to signal availability</li>
+                  <li><strong>Difficulty finding students outside immediate friend or class circles</strong></li>
+                </ul>
+                <p>
+                  At the same time, students who are actively looking to join a project often have no structured way to see who is hiring for which role. That creates a persistent <strong>discovery gap</strong>. LetJoin reduces that gap by organizing people, roles, and opportunities inside one focused environment.
+                </p>
+              </div>
+            </article>
+
+            <!-- 04: The Solution -->
+            <article id="solution" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">04</span>
+                <h2 class="cs-section-title">The Solution</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  Instead of searching across dozens of unrelated group chats, LetJoin gives students one structured workflow to move from discovery to collaboration:
+                </p>
+              </div>
+              <ol class="cs-ordered-list">
+                <li>
+                  <span class="cs-ordered-num">01</span>
+                  <span><strong>Create a student profile</strong> with department, year, skills, interests, availability, and optional hackathon background.</span>
+                </li>
+                <li>
+                  <span class="cs-ordered-num">02</span>
+                  <span><strong>Discover collaboration posts</strong> across active Invites and Interested listings.</span>
+                </li>
+                <li>
+                  <span class="cs-ordered-num">03</span>
+                  <span><strong>Find teammates</strong> across departments and years using structured search and filters.</span>
+                </li>
+                <li>
+                  <span class="cs-ordered-num">04</span>
+                  <span><strong>Explore opportunities</strong> covering hackathons, projects, research, startups, and competitions.</span>
+                </li>
+                <li>
+                  <span class="cs-ordered-num">05</span>
+                  <span><strong>View student profiles</strong> to understand context, skills, availability, and prior participation.</span>
+                </li>
+                <li>
+                  <span class="cs-ordered-num">06</span>
+                  <span><strong>Connect directly</strong> via authorized Call, WhatsApp, email, or an in-app connection request.</span>
+                </li>
+                <li>
+                  <span class="cs-ordered-num">07</span>
+                  <span><strong>Participate in team-based collaboration</strong> through role-structured Team Rooms and join requests.</span>
+                </li>
+                <li>
+                  <span class="cs-ordered-num">08</span>
+                  <span><strong>Receive notifications</strong> when relevant posts, team openings, join requests, or status updates occur.</span>
+                </li>
+              </ol>
+              <div class="cs-note-box">
+                <strong>Clear boundary:</strong> The goal is not to replace existing communication platforms like WhatsApp or phone calls. The goal is to make <strong>discovery and initial team formation</strong> structured and reliable.
+              </div>
+            </article>
+
+            <!-- 05: Who Is LetJoin For? -->
+            <article id="audience" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">05</span>
+                <h2 class="cs-section-title">Who Is LetJoin For?</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  LetJoin is built specifically for <strong>SKCET students</strong> (Sri Krishna College of Engineering and Technology). Access is scoped around the college ecosystem, requiring authentication through the institutional <code class="cs-code">@skcet.ac.in</code> email domain.
+                </p>
+              </div>
+              <div class="cs-grid-2">
+                <div class="cs-card">
+                  <span class="cs-card-kicker">01 · Community Focus</span>
+                  <h3 class="cs-card-title">Keeps the platform campus-centered</h3>
+                  <p>Students browse peers, departments, and initiatives relevant to their actual college environment rather than global noise.</p>
+                </div>
+                <div class="cs-card">
+                  <span class="cs-card-kicker">02 · Trust</span>
+                  <h3 class="cs-card-title">Verified institutional identity</h3>
+                  <p>Requiring <code class="cs-code">@skcet.ac.in</code> emails improves baseline trust between students before sharing contact details or forming teams.</p>
+                </div>
+                <div class="cs-card">
+                  <span class="cs-card-kicker">03 · Signal Quality</span>
+                  <h3 class="cs-card-title">Reduces irrelevant external accounts</h3>
+                  <p>Domain enforcement on both client and server blocks non-institutional sign-ins and protects campus listings from outside spam.</p>
+                </div>
+                <div class="cs-card">
+                  <span class="cs-card-kicker">04 · Context</span>
+                  <h3 class="cs-card-title">Makes discovery contextual</h3>
+                  <p>Departments, academic years, and hackathon participation mean more when everyone shares the same academic structure.</p>
+                </div>
+              </div>
+              <div class="cs-note-box">
+                <strong>Scope note:</strong> LetJoin is currently scoped strictly to SKCET (<code class="cs-code">@skcet.ac.in</code>) and is not open as a public multi-college platform.
+              </div>
+            </article>
+
+            <!-- 06: Core Features -->
+            <article id="features" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">06</span>
+                <h2 class="cs-section-title">Core Features</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  Every feature in LetJoin maps directly to a concrete step in discovering peers, forming teams, and coordinating opportunities.
+                </p>
+              </div>
+
+              <div class="cs-feature-list">
+
+                <!-- Feature 01 -->
+                <div class="cs-feature-card">
+                  <div class="cs-feature-head">
+                    <span class="cs-feature-num">Feature 01</span>
+                    <h3 class="cs-feature-name">Student Profiles</h3>
+                  </div>
+                  <div class="cs-feature-rows">
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">What it does</span>
+                      <div class="cs-feature-value">Stores structured student profiles including name, department, year of study, skills, tools, collaboration interests, availability status, contact preferences, optional phone number (shared only when opted in), and past hackathon entries with total participation count.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Why it exists</span>
+                      <div class="cs-feature-value">Reaching out blindly to an unfamiliar student creates hesitation; basic context helps peers assess fit and availability before messaging.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Student benefit</span>
+                      <div class="cs-feature-value">Students present what they work on and control exactly which contact channels (email, phone, WhatsApp) are visible to others.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Feature 02 -->
+                <div class="cs-feature-card">
+                  <div class="cs-feature-head">
+                    <span class="cs-feature-num">Feature 02</span>
+                    <h3 class="cs-feature-name">Collaborate</h3>
+                  </div>
+                  <div class="cs-feature-rows">
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">What it does</span>
+                      <div class="cs-feature-value">Dedicated home category and feed surfacing collaboration-focused posts (both <code class="cs-code">INVITE</code> posts seeking collaborators and <code class="cs-code">INTERESTED</code> posts from students ready to join) alongside open teams.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Why it exists</span>
+                      <div class="cs-feature-value">Not every initiative is a formal competition; students often want to pair up on research, open-source builds, or side projects.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Student benefit</span>
+                      <div class="cs-feature-value">Both students with ideas and students looking to contribute gain a single place to find active collaboration intent.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Feature 03 -->
+                <div class="cs-feature-card">
+                  <div class="cs-feature-head">
+                    <span class="cs-feature-num">Feature 03</span>
+                    <h3 class="cs-feature-name">Find Teammates</h3>
+                  </div>
+                  <div class="cs-feature-rows">
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">What it does</span>
+                      <div class="cs-feature-value">
+                        <p>A dedicated teammate discovery experience combining the student directory, open teams, and teammate requests—filterable by department, year, skill, interest, availability, and minimum hackathon count.</p>
+                        <p><strong>Intentional omission:</strong> LetJoin does <strong>not</strong> display a “Good Match” label or automatic skill-compatibility score on student cards or discovery results.</p>
+                      </div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Why it exists</span>
+                      <div class="cs-feature-value">Students should not have to rely purely on who sits in their classroom or friend circle to assemble a cross-department team.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Student benefit</span>
+                      <div class="cs-feature-value">Students retain full judgment—inspecting real skills, departments, availability, and hackathon participation directly rather than trusting an opaque score.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Feature 04 -->
+                <div class="cs-feature-card">
+                  <div class="cs-feature-head">
+                    <span class="cs-feature-num">Feature 04</span>
+                    <h3 class="cs-feature-name">Opportunities</h3>
+                  </div>
+                  <div class="cs-feature-rows">
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">What it does</span>
+                      <div class="cs-feature-value">Centralizes student listings across Hackathon, Research, Project, Startup, Competition, Collaboration, and Other categories with role needs, preferred department/year, skills, timeline, expiry windows (7, 14, or 30 days), bookmarking, and owner post management.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Why it exists</span>
+                      <div class="cs-feature-value">Opportunity announcements posted in chat groups quickly scroll out of sight and lose status context (open vs. closed).</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Student benefit</span>
+                      <div class="cs-feature-value">Active listings stay structured, filterable, saveable, and clearly marked with deadlines and open positions.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Feature 05 -->
+                <div class="cs-feature-card">
+                  <div class="cs-feature-head">
+                    <span class="cs-feature-num">Feature 05</span>
+                    <h3 class="cs-feature-name">Team Rooms</h3>
+                  </div>
+                  <div class="cs-feature-rows">
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">What it does</span>
+                      <div class="cs-feature-value">
+                        <p>Provides a structured team formation space where creators define what they are building, category, timeline, and exact role counts—tracking filled vs. open slots across <code class="cs-code">DRAFT</code>, <code class="cs-code">OPEN</code>, <code class="cs-code">FULL</code>, and <code class="cs-code">CLOSED</code> lifecycle states. Students submit role-specific join requests; creators accept or reject, and teams automatically mark <code class="cs-code">FULL</code> when every slot is filled.</p>
+                        <div class="cs-role-pills" aria-label="Example team role counts">
+                          <span class="cs-role-pill">ML — 2</span>
+                          <span class="cs-role-pill">UI — 3</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Why it exists</span>
+                      <div class="cs-feature-value">Free-text “need teammates” posts leave ambiguity about which roles are still open and how many members are required.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Student benefit</span>
+                      <div class="cs-feature-value">Applicants immediately see exact open roles and capacity progress before requesting to join, while creators manage rosters without overbooking.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Feature 06 -->
+                <div class="cs-feature-card">
+                  <div class="cs-feature-head">
+                    <span class="cs-feature-num">Feature 06</span>
+                    <h3 class="cs-feature-name">Connect</h3>
+                  </div>
+                  <div class="cs-feature-rows">
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">What it does</span>
+                      <div class="cs-feature-value">Opens a privacy-aware Connect sheet powered by <code class="cs-code">/api/students/:id/connect</code> offering direct <strong>Call</strong> (<code class="cs-code">tel:</code>) and <strong>WhatsApp</strong> (<code class="cs-code">wa.me</code> with prefilled collaboration message) actions when the student opts in, plus email and an in-app connection request note fallback when phone/WhatsApp sharing is disabled.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Why it exists</span>
+                      <div class="cs-feature-value">Discovery loses value if students have to hunt for contact details across other platforms after finding the right teammate.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Student benefit</span>
+                      <div class="cs-feature-value">Moves seamlessly from profile discovery to a real conversation while keeping raw phone numbers hidden from public list endpoints.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Feature 07 -->
+                <div class="cs-feature-card">
+                  <div class="cs-feature-head">
+                    <span class="cs-feature-num">Feature 07</span>
+                    <h3 class="cs-feature-name">Notifications</h3>
+                  </div>
+                  <div class="cs-feature-rows">
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">What it does</span>
+                      <div class="cs-feature-value">Database-backed in-app notifications with unread badge counts, quick panel preview, dedicated <code class="cs-code">/notifications</code> page, and individual/bulk mark-as-read actions covering team launches (<code class="cs-code">TEAM_CREATED</code>), join requests, accept/reject updates, full/closed team transitions, connection requests, and opportunity activity.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Why it exists</span>
+                      <div class="cs-feature-value">Students should not have to refresh every page manually to learn about a new team opening or request decision.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Student benefit</span>
+                      <div class="cs-feature-value">Keeps users informed of relevant team and collaboration events inside one inbox with duplicate-protected delivery.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Feature 08 -->
+                <div class="cs-feature-card">
+                  <div class="cs-feature-head">
+                    <span class="cs-feature-num">Feature 08</span>
+                    <h3 class="cs-feature-name">Search / Discovery</h3>
+                  </div>
+                  <div class="cs-feature-rows">
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">What it does</span>
+                      <div class="cs-feature-value">Debounced, server-backed search and multi-parameter filtering across students, teams, and opportunities—supporting department, year, skill, interest, availability, category, and sorting (<code class="cs-code">newest</code>, <code class="cs-code">expiring_soon</code>, <code class="cs-code">relevant</code>) with paginated SQL responses.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Why it exists</span>
+                      <div class="cs-feature-value">As more students and posts join the platform, simple chronological scrolling stops scaling for targeted teammate discovery.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Student benefit</span>
+                      <div class="cs-feature-value">Students locate specific skills, open team roles, or relevant departments quickly from Home, Topbar search, or the dedicated Discover directory.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Feature 09 -->
+                <div class="cs-feature-card">
+                  <div class="cs-feature-head">
+                    <span class="cs-feature-num">Feature 09</span>
+                    <h3 class="cs-feature-name">PWA Experience</h3>
+                  </div>
+                  <div class="cs-feature-rows">
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">What it does</span>
+                      <div class="cs-feature-value">Configured as an installable Progressive Web App with <code class="cs-code">manifest.webmanifest</code>, standalone display mode, standard and maskable icons, Apple touch icon, native install prompt button, iOS Home Screen install modal, and a service worker (<code class="cs-code">sw.js</code>) for safe public static asset caching.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Why it exists</span>
+                      <div class="cs-feature-value">College students primarily check opportunities and coordinate teams from their phones rather than keeping a desktop tab open.</div>
+                    </div>
+                    <div class="cs-feature-row">
+                      <span class="cs-feature-label">Student benefit</span>
+                      <div class="cs-feature-value">Launches directly from the home screen in an app-like viewport without app-store friction while never caching private API responses.</div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </article>
+
+            <!-- 07: How LetJoin Works (User Flow) -->
+            <article id="user-flow" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">07</span>
+                <h2 class="cs-section-title">How LetJoin Works</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  The end-to-end interaction path keeps onboarding quick and guides every student cleanly from verified sign-in to real collaboration:
+                </p>
+              </div>
+              <div class="cs-flow-panel">
+                <span class="cs-flow-caption">Primary User Flow</span>
+                <div class="cs-flow-stack" role="list" aria-label="LetJoin user flow">
+                  <div class="cs-flow-node" role="listitem">Student</div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node" role="listitem">Institutional Authentication <span class="cs-flow-node-sub">@skcet.ac.in via Supabase Auth</span></div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node" role="listitem">Profile / Onboarding <span class="cs-flow-node-sub">Department, year, skills, interests, availability</span></div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node" role="listitem">Dashboard <span class="cs-flow-node-sub">Search, availability filters &amp; horizontal rows</span></div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node" role="listitem">Collaborate / Find Teammates / Opportunities</div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node" role="listitem">Discover Students / Teams / Posts</div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node" role="listitem">View Profile</div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node" role="listitem">Connect</div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node cs-flow-node-primary" role="listitem">Call / WhatsApp / Collaboration</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 08: Application Structure -->
+            <article id="app-structure" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">08</span>
+                <h2 class="cs-section-title">Application Structure</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  The interface separates primary discovery intents from supporting workspace utilities so students always know where to look:
+                </p>
+              </div>
+              <div class="cs-grid-2">
+                <div class="cs-card">
+                  <span class="cs-card-kicker">Primary Discovery Areas</span>
+                  <h3 class="cs-card-title">Home Category Navigation</h3>
+                  <ul class="cs-list" style="margin-bottom: 0;">
+                    <li><strong>Collaborate</strong> — Active collaboration posts and open teams</li>
+                    <li><strong>Find Teammates</strong> — Student directory, open squads, and teammate invites</li>
+                    <li><strong>Opportunities</strong> — Categorized campus hackathons, projects, and research</li>
+                  </ul>
+                </div>
+                <div class="cs-card">
+                  <span class="cs-card-kicker">Supporting Modules</span>
+                  <h3 class="cs-card-title">Connected Workspace Routes</h3>
+                  <ul class="cs-list" style="margin-bottom: 0;">
+                    <li><strong>Student Profiles</strong> (<code class="cs-code">/profile</code>, <code class="cs-code">/students/:id</code>)</li>
+                    <li><strong>Team Rooms</strong> (<code class="cs-code">/teams</code>, <code class="cs-code">/teams/new</code>, <code class="cs-code">/teams/:teamId</code>)</li>
+                    <li><strong>Notifications</strong> (<code class="cs-code">/notifications</code> + header panel)</li>
+                    <li><strong>Search &amp; Posts</strong> (<code class="cs-code">/discover</code>, <code class="cs-code">/opportunities</code>, <code class="cs-code">/my-posts</code>)</li>
+                    <li><strong>Connections &amp; Settings</strong> (Connect modal, privacy flags, theme, help)</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="project-detail-prose" style="margin-top: 1rem;">
+                <p>
+                  Together, these sections act as one loop: a student publishes a Team Room or post, peers discover it via Home categories or Search, inspect the creator’s profile, submit a join request or connect directly, and track every state transition through Notifications and My Posts.
+                </p>
+              </div>
+            </article>
+
+            <!-- 09: Mobile-First Design -->
+            <article id="mobile-first" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">09</span>
+                <h2 class="cs-section-title">Designed for Student Usage</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  Because student discovery happens largely on phones between classes, LetJoin takes a mobile-first layout approach. Instead of dumping every listing into an endless vertical stack of oversized cards, the Home experience organizes discovery into compact <strong>horizontal, swipeable card rows</strong> (<code class="cs-code">HorizontalCardRow</code>) with CSS scroll snapping on touch screens and subtle chevron controls on desktop.
+                </p>
+                <p>
+                  On mobile screens, primary actions live inside a fixed bottom navigation bar (<code class="cs-code">Home</code>, <code class="cs-code">Discover</code>, <code class="cs-code">Create</code>, <code class="cs-code">Notifications</code>, <code class="cs-code">Profile</code>), while secondary filters tuck into a slide-over filter drawer (<code class="cs-code">FilterDrawer</code>). The goal across every viewport is:
+                </p>
+                <ul class="cs-list">
+                  <li><strong>Faster scanning</strong> across opportunities, teams, and student rows</li>
+                  <li><strong>Less visual overload</strong> through restrained cards and clear metadata hierarchy</li>
+                  <li><strong>Better mobile ergonomics</strong> with safe-area padding and touch-sized targets</li>
+                  <li><strong>Easier discovery</strong> via search-first controls and horizontal category tabs</li>
+                  <li><strong>Natural touch interaction</strong> using native swipe scrolling with scroll-snap alignment</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 10: Technical Architecture -->
+            <article id="architecture" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">10</span>
+                <h2 class="cs-section-title">Technical Architecture</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  LetJoin is implemented as a TypeScript full-stack web application deployed on Vercel, combining a React SPA/PWA frontend, an Express 5 REST API wrapped as a serverless function, Supabase Auth for identity verification, and Neon PostgreSQL for relational and JSONB storage.
+                </p>
+              </div>
+
+              <div class="cs-flow-panel">
+                <span class="cs-flow-caption">System Architecture</span>
+                <div class="cs-flow-stack" role="list" aria-label="Technical architecture layers">
+                  <div class="cs-flow-node" role="listitem">User <span class="cs-flow-node-sub">Mobile &amp; desktop browsers, installed PWA</span></div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node" role="listitem">Frontend / PWA <span class="cs-flow-node-sub">React 19 · TypeScript · Vite 8 · Tailwind CSS v4 · React Router v7 · sw.js</span></div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node" role="listitem">Authentication &amp; Authorization <span class="cs-flow-node-sub">Supabase Auth (Email/Password &amp; Google OAuth) + @skcet.ac.in server gate</span></div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node" role="listitem">Application / API Layer <span class="cs-flow-node-sub">Express 5 · Vercel Serverless (/api) · Rate Limiting · Validation · Transactions</span></div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node cs-flow-node-primary" role="listitem">Neon PostgreSQL Database <span class="cs-flow-node-sub">pg.Pool (node-postgres, parameterized SQL, SSL)</span></div>
+                  <div class="cs-flow-connector" aria-hidden="true">↓</div>
+                  <div class="cs-flow-node" role="listitem">Profiles · Posts · Teams · Notifications · Connections · Audit Logs</div>
+                </div>
+              </div>
+
+              <div class="cs-table-wrap">
+                <table class="cs-table">
+                  <thead>
+                    <tr>
+                      <th>Layer</th>
+                      <th>Verified Implementation</th>
+                      <th>Notes</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Frontend</strong></td>
+                      <td>React 19, TypeScript, Vite 8, Tailwind CSS v4, React Router v7</td>
+                      <td>Icons via <code class="cs-code">lucide-react</code>; typography via <code class="cs-code">@fontsource/inter</code>; light/dark theme support.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Backend / API</strong></td>
+                      <td>Node.js + Express 5 (<code class="cs-code">server/app.ts</code>, <code class="cs-code">server/teams.ts</code>)</td>
+                      <td>Runs locally via <code class="cs-code">server/index.ts</code>; deployed via Vercel handler <code class="cs-code">api/index.ts</code>.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Authentication</strong></td>
+                      <td>Supabase Auth (<code class="cs-code">@supabase/supabase-js</code>)</td>
+                      <td>Email/password &amp; Google OAuth; bearer token verified server-side via <code class="cs-code">supabase.auth.getUser()</code>.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Database</strong></td>
+                      <td>Neon PostgreSQL via <code class="cs-code">pg</code> (<code class="cs-code">node-postgres</code>)</td>
+                      <td>Direct parameterized SQL (no ORM); SSL with <code class="cs-code">rejectUnauthorized: true</code> and serverless-tuned pool (<code class="cs-code">max: 5</code> on serverless, <code class="cs-code">10</code> persistent).</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Deployment</strong></td>
+                      <td>Vercel (<code class="cs-code">vercel.json</code>)</td>
+                      <td>Rewrites <code class="cs-code">/api/(.*)</code> to serverless handler and SPA routes to <code class="cs-code">/index.html</code>. Live at <code class="cs-code">www.letjoin.online</code>.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>PWA</strong></td>
+                      <td>Web App Manifest + Service Worker (<code class="cs-code">public/sw.js</code>)</td>
+                      <td>Caches only public static assets; installable on desktop/Android and guided on iOS.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Notifications</strong></td>
+                      <td>PostgreSQL-backed in-app notifications</td>
+                      <td>Dedicated unread counts, read-state updates, dedup indexes, and subscription table ready for future Web Push dispatch.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="project-detail-prose">
+                <p>
+                  Key backend API route groups include <code class="cs-code">/api/health</code>, <code class="cs-code">/api/institution</code>, <code class="cs-code">/api/bootstrap</code>, <code class="cs-code">/api/auth/*</code>, <code class="cs-code">/api/users/me</code>, <code class="cs-code">/api/students/*</code> (including <code class="cs-code">/connect</code>), <code class="cs-code">/api/opportunities/*</code> (including <code class="cs-code">/bookmark</code>), <code class="cs-code">/api/teams/*</code> and <code class="cs-code">/api/me/teams</code>, <code class="cs-code">/api/notifications/*</code>, <code class="cs-code">/api/connections</code>, and <code class="cs-code">/api/contact-requests</code>.
+                </p>
+              </div>
+            </article>
+
+            <!-- 11: Database / Data Model -->
+            <article id="data-model" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">11</span>
+                <h2 class="cs-section-title">Database / Data Model</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  The database schema in <code class="cs-code">server/schema.ts</code> initializes idempotently using raw PostgreSQL DDL with foreign keys, <code class="cs-code">CHECK</code> constraints, partial indexes, and GIN indexes on JSONB arrays. Below are the exact tables implemented in the codebase:
+                </p>
+              </div>
+
+              <div class="cs-table-wrap">
+                <table class="cs-table">
+                  <thead>
+                    <tr>
+                      <th>Table</th>
+                      <th>Purpose &amp; Key Relationships</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><code class="cs-code">institutions</code></td>
+                      <td>Institution configuration (<code class="cs-code">SKCET</code>, allowed domain <code class="cs-code">skcet.ac.in</code>, departments, years, skills, interests, opportunity types).</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">users</code></td>
+                      <td>Student profiles linked to <code class="cs-code">institutions</code>: department, year, JSONB <code class="cs-code">skills</code>/<code class="cs-code">tools</code>/<code class="cs-code">interested_in</code>, availability, contact visibility flags, hackathon entries, and notification preferences.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">opportunities</code></td>
+                      <td><code class="cs-code">INVITE</code> and <code class="cs-code">INTERESTED</code> collaboration posts referencing creator <code class="cs-code">users</code>, category, preferred dept/year, skills, expiry timestamp, positions, and status.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">opportunity_bookmarks</code></td>
+                      <td>Composite-key join table (<code class="cs-code">user_id</code>, <code class="cs-code">opportunity_id</code>) for saved listings.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">teams</code></td>
+                      <td>Team Rooms referencing creator <code class="cs-code">users</code>, name, build summary, category, timeline, and lifecycle status (<code class="cs-code">DRAFT</code>, <code class="cs-code">OPEN</code>, <code class="cs-code">FULL</code>, <code class="cs-code">CLOSED</code>).</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">team_roles</code></td>
+                      <td>Required roles per team enforcing <code class="cs-code">required_count</code> (1–25) and <code class="cs-code">filled_count &lt;= required_count</code> at the database constraint level.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">team_members</code></td>
+                      <td>Accepted roster linking <code class="cs-code">teams</code>, <code class="cs-code">users</code>, and <code class="cs-code">team_roles</code> with a unique (<code class="cs-code">team_id</code>, <code class="cs-code">user_id</code>) constraint.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">team_join_requests</code></td>
+                      <td>Applicant requests per team and role across statuses (<code class="cs-code">PENDING</code>, <code class="cs-code">ACCEPTED</code>, <code class="cs-code">REJECTED</code>, <code class="cs-code">CANCELLED</code>, <code class="cs-code">CLOSED_TEAM_FULL</code>, <code class="cs-code">CLOSED_BY_CREATOR</code>).</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">team_audit_logs</code></td>
+                      <td>Structured audit trail of team lifecycle actions (<code class="cs-code">TEAM_CREATED</code>, <code class="cs-code">TEAM_PUBLISHED</code>, <code class="cs-code">JOIN_REQUEST_CREATED</code>, <code class="cs-code">REQUEST_ACCEPTED</code>, <code class="cs-code">MEMBER_JOINED</code>) with JSONB details.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">notifications</code></td>
+                      <td>Per-user inbox with read flag, action URL, and optional foreign/reference IDs for opportunities, students, and teams.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">notification_subscriptions</code></td>
+                      <td>Stores browser notification subscription endpoints and permission states per user with a unique (<code class="cs-code">user_id</code>, <code class="cs-code">endpoint</code>) index.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">contact_requests</code></td>
+                      <td>Tracks in-app collaboration notes between sender and recipient students (optionally tied to an opportunity).</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">connections</code></td>
+                      <td>Records peer connection states (<code class="cs-code">PENDING</code>, <code class="cs-code">ACCEPTED</code>, <code class="cs-code">DECLINED</code>) with a unique (<code class="cs-code">sender_id</code>, <code class="cs-code">receiver_id</code>) pair index.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="project-detail-prose">
+                <p>
+                  <strong>Indexing &amp; integrity highlights:</strong> GIN indexes (<code class="cs-code">idx_users_skills_gin</code>, <code class="cs-code">idx_users_interests_gin</code>, <code class="cs-code">idx_opportunities_skills_gin</code>) support skill/interest filtering; partial indexes focus lookups on onboarded users, active opportunities, unread notifications, and pending join requests; and unique partial indexes (<code class="cs-code">idx_team_join_requests_pending</code>, <code class="cs-code">idx_team_roles_unique_name</code>, <code class="cs-code">idx_notifications_dedup</code>, <code class="cs-code">idx_notifications_team_dedup</code>) enforce uniqueness inside PostgreSQL itself.
+                </p>
+              </div>
+            </article>
+
+            <!-- 12: Authentication & Access Control -->
+            <article id="auth" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">12</span>
+                <h2 class="cs-section-title">Authentication &amp; Access Control</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  LetJoin is not a public anonymous forum. Every protected workspace screen and API endpoint verifies both identity and institutional eligibility before returning data:
+                </p>
+                <ul class="cs-list">
+                  <li><strong>Supabase Auth sessions:</strong> Students sign in using email/password or Google OAuth via <code class="cs-code">@supabase/supabase-js</code>. Session persistence and automatic token refresh are handled on the client, and API requests attach <code class="cs-code">Authorization: Bearer &lt;token&gt;</code>.</li>
+                  <li><strong>Server-side token verification:</strong> <code class="cs-code">requireAuthenticatedUser</code> validates bearer tokens using <code class="cs-code">supabase.auth.getUser()</code> with a 5-second timeout. A bounded in-memory cache keyed by SHA-256 token hash (25-second TTL, capped at 1,000 entries) absorbs read bursts and is bypassed on auth sync and onboarding.</li>
+                  <li><strong>Exact <code class="cs-code">@skcet.ac.in</code> enforcement:</strong> Both client helpers and server middleware run <code class="cs-code">isAllowedInstitutionEmail</code> (case-insensitive domain match). Non-SKCET accounts are rejected with HTTP <code class="cs-code">403 SKCET_EMAIL_REQUIRED</code> and signed out on the client.</li>
+                  <li><strong>Mandatory onboarding gate:</strong> Authenticated students cannot enter the main workspace until name, department, and year are saved and <code class="cs-code">onboarding_completed</code> is <code class="cs-code">TRUE</code> in PostgreSQL.</li>
+                  <li><strong>Scoped authorization &amp; privacy:</strong> Post edits/deletes check <code class="cs-code">created_by_id</code>; Team Room management and join request lists check <code class="cs-code">creator_id</code>; non-creators cannot inspect <code class="cs-code">DRAFT</code> teams; and raw phone strings are omitted from discovery queries, released only through <code class="cs-code">/api/students/:id/connect</code> when opt-in flags allow.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 13: Security & Reliability -->
+            <article id="security" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">13</span>
+                <h2 class="cs-section-title">Security &amp; Reliability</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  During development, the platform was hardened and tested across key security and reliability boundaries rather than focusing solely on happy-path features:
+                </p>
+                <ul class="cs-list">
+                  <li><strong>Authentication &amp; Authorization testing:</strong> Unauthenticated calls and invalid tokens return <code class="cs-code">401</code>; non-<code class="cs-code">@skcet.ac.in</code> tokens return <code class="cs-code">403</code>; creator-only routes block non-owners.</li>
+                  <li><strong>IDOR testing:</strong> Verified that an authenticated student cannot edit or delete another student’s opportunity (<code class="cs-code">403</code>), view another team’s join requests or draft (<code class="cs-code">403</code>/<code class="cs-code">404</code>), or mark another user’s private notification as read (<code class="cs-code">404</code>) simply by changing record identifiers.</li>
+                  <li><strong>Concurrency protection:</strong> Team publish, close, request creation, and request acceptance execute inside PostgreSQL <code class="cs-code">BEGIN</code>/<code class="cs-code">COMMIT</code> transactions with <code class="cs-code">SELECT ... FOR UPDATE</code> row locks and conditional updates (<code class="cs-code">WHERE filled_count &lt; required_count</code>), ensuring simultaneous acceptances cannot exceed role capacity or leave inconsistent team states.</li>
+                  <li><strong>Duplicate prevention:</strong> Opportunity and team creation reuse matching submissions within a 15-second window; rapid duplicate contact requests return <code class="cs-code">409</code> within 30 seconds; partial unique indexes block duplicate pending join requests and duplicate notifications (<code class="cs-code">ON CONFLICT DO NOTHING</code>).</li>
+                  <li><strong>Input &amp; data access validation:</strong> All SQL uses parameterized placeholders with <code class="cs-code">escapeLikePattern</code> for <code class="cs-code">LIKE</code> searches; strings and arrays are trimmed, length-bounded, and deduplicated; request bodies are capped at <code class="cs-code">64kb</code>; and private API responses set <code class="cs-code">Cache-Control: no-store, private</code>.</li>
+                  <li><strong>Rate limiting &amp; resilience:</strong> Tiered in-memory limiters (<code class="cs-code">120/min</code> reads, <code class="cs-code">30/min</code> writes, <code class="cs-code">20/min</code> auth sync, <code class="cs-code">15/min</code> contact actions) key by IP plus token suffix so students sharing campus NAT do not block each other. Structured logs track slow requests (&ge; 500ms) and transient database errors.</li>
+                  <li><strong>Safe PWA caching:</strong> The service worker strictly caches public static assets and ignores <code class="cs-code">/api/*</code>, cross-origin auth traffic, and requests carrying <code class="cs-code">Authorization</code> headers, with a <code class="cs-code">CLEAR_PRIVATE_CACHES</code> message handler on sign-out.</li>
+                </ul>
+              </div>
+              <div class="cs-note-box">
+                <strong>Framing note:</strong> These checks represent engineering validation and security testing performed during development—not an external penetration test or formal third-party security certification.
+              </div>
+            </article>
+
+            <!-- 14: Testing & Validation -->
+            <article id="testing" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">14</span>
+                <h2 class="cs-section-title">Testing &amp; Validation</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  Important user and backend flows were validated using automated Node.js (<code class="cs-code">node:test</code>) integration and unit test suites alongside preparation for a college/HOD demonstration and audit:
+                </p>
+              </div>
+              <div class="cs-table-wrap">
+                <table class="cs-table">
+                  <thead>
+                    <tr>
+                      <th>Test Suite</th>
+                      <th>Verified Coverage</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><code class="cs-code">tests/collabService.test.ts</code></td>
+                      <td>SKCET defaults, email/phone privacy filtering, server mapper field stripping, exact case-insensitive <code class="cs-code">@skcet.ac.in</code> validation, search/filter sorting, notification types, and <code class="cs-code">tel:</code> / <code class="cs-code">wa.me</code> phone normalization.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">tests/teams.test.ts</code></td>
+                      <td>Team Room lifecycle (<code class="cs-code">DRAFT</code> → <code class="cs-code">OPEN</code> → <code class="cs-code">FULL</code>), role slot tracking, notifications, IDOR rejection for non-creators, and concurrent join-request acceptance against real PostgreSQL transactions.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="cs-code">tests/hodDemoE2E.test.ts</code></td>
+                      <td>End-to-end demo readiness covering auth boundaries (<code class="cs-code">401</code>/<code class="cs-code">403</code>), onboarding, profile persistence, post creation &amp; invalid input checks, duplicate submission protection, search/category filtering, IDOR checks on posts and notifications, read-state persistence, and concurrent multi-user activity.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="project-detail-prose">
+                <p>
+                  The project was prepared and checked specifically for a college/HOD demonstration and audit to confirm that authentication, onboarding, posts, search, notifications, access control, duplicate handling, concurrency, and IDOR boundaries behave predictably under realistic multi-user flows.
+                </p>
+              </div>
+            </article>
+
+            <!-- 15: Key Design Decisions -->
+            <article id="design-decisions" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">15</span>
+                <h2 class="cs-section-title">Key Design Decisions</h2>
+              </header>
+              <div class="cs-decision-list">
+                <div class="cs-decision-item">
+                  <span class="cs-decision-num">01</span>
+                  <div>
+                    <h3 class="cs-decision-q">Why college-specific access?</h3>
+                    <p class="cs-decision-a">Restricting sign-in to <code class="cs-code">@skcet.ac.in</code> keeps the community trustworthy, prevents irrelevant external traffic, and ensures every profile, department, and opportunity makes immediate sense to SKCET students.</p>
+                  </div>
+                </div>
+                <div class="cs-decision-item">
+                  <span class="cs-decision-num">02</span>
+                  <div>
+                    <h3 class="cs-decision-q">Why build it as a PWA?</h3>
+                    <p class="cs-decision-a">A Progressive Web App lets students install LetJoin on Android, iOS, or desktop straight from the browser—offering quick home-screen access and standalone feel without maintaining separate native app stores.</p>
+                  </div>
+                </div>
+                <div class="cs-decision-item">
+                  <span class="cs-decision-num">03</span>
+                  <div>
+                    <h3 class="cs-decision-q">Why mobile-first with horizontal rows?</h3>
+                    <p class="cs-decision-a">Most students browse between classes on phones. Swipeable horizontal rows prevent card fatigue and make scanning multiple collaboration categories dramatically faster than scrolling long vertical stacks.</p>
+                  </div>
+                </div>
+                <div class="cs-decision-item">
+                  <span class="cs-decision-num">04</span>
+                  <div>
+                    <h3 class="cs-decision-q">Why separate Collaborate, Find Teammates, and Opportunities?</h3>
+                    <p class="cs-decision-a">Each represents a different intent: pairing up on ongoing work, browsing specific people or open squads, or finding structured hackathon/project/research listings. Separating them reduces clutter and speeds up discovery.</p>
+                  </div>
+                </div>
+                <div class="cs-decision-item">
+                  <span class="cs-decision-num">05</span>
+                  <div>
+                    <h3 class="cs-decision-q">Why Team Rooms?</h3>
+                    <p class="cs-decision-a">Free-text posts hide which roles are filled. Team Rooms make role counts explicit (e.g., <code class="cs-code">ML — 2</code>, <code class="cs-code">UI — 3</code>), enforce capacity inside PostgreSQL transactions, and manage join requests cleanly from open to full.</p>
+                  </div>
+                </div>
+                <div class="cs-decision-item">
+                  <span class="cs-decision-num">06</span>
+                  <div>
+                    <h3 class="cs-decision-q">Why direct Call / WhatsApp connection?</h3>
+                    <p class="cs-decision-a">Students already coordinate daily over WhatsApp and phone calls. Offering privacy-gated <code class="cs-code">tel:</code> and <code class="cs-code">wa.me</code> links removes friction instead of forcing users into yet another isolated chat silo.</p>
+                  </div>
+                </div>
+                <div class="cs-decision-item">
+                  <span class="cs-decision-num">07</span>
+                  <div>
+                    <h3 class="cs-decision-q">Why built-in notifications?</h3>
+                    <p class="cs-decision-a">Team launches, join requests, acceptance decisions, and relevant opportunity posts lose momentum if students miss them. Persistent in-app notifications close the loop without requiring constant manual checking.</p>
+                  </div>
+                </div>
+                <div class="cs-decision-item">
+                  <span class="cs-decision-num">08</span>
+                  <div>
+                    <h3 class="cs-decision-q">Why no “Good Match” skill score?</h3>
+                    <p class="cs-decision-a">LetJoin intentionally avoids displaying an automatic compatibility or “Good Match” score during discovery. Human collaboration depends on context, motivation, and willingness to learn—not just keyword overlap. Giving students clean profiles and filters puts discovery decisions back in their hands instead of behind an opaque score.</p>
+                  </div>
+                </div>
+                <div class="cs-decision-item">
+                  <span class="cs-decision-num">09</span>
+                  <div>
+                    <h3 class="cs-decision-q">Why structured discovery instead of only chat?</h3>
+                    <p class="cs-decision-a">Chat excels at conversation once a group exists, but performs poorly as a searchable directory. Structured profiles, Team Rooms, filters, and statuses persist long after messages would have been buried.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 16: Benefits -->
+            <article id="benefits" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">16</span>
+                <h2 class="cs-section-title">Benefits</h2>
+              </header>
+              <div class="cs-grid-3">
+                <div class="cs-card-white">
+                  <span class="cs-card-kicker">Students</span>
+                  <h3 class="cs-card-title">Clearer peer discovery</h3>
+                  <ul class="cs-list" style="margin-bottom: 0;">
+                    <li>Easier teammate discovery</li>
+                    <li>Easier project collaboration</li>
+                    <li>Better visibility into opportunities</li>
+                    <li>Faster, direct connection with peers</li>
+                    <li>Centralized campus discovery</li>
+                  </ul>
+                </div>
+                <div class="cs-card-white">
+                  <span class="cs-card-kicker">Teams</span>
+                  <h3 class="cs-card-title">Structured formation</h3>
+                  <ul class="cs-list" style="margin-bottom: 0;">
+                    <li>Easier role discovery</li>
+                    <li>Clear visibility of required roles</li>
+                    <li>Faster team formation</li>
+                    <li>Capacity-safe join workflow</li>
+                    <li>Structured team collaboration</li>
+                  </ul>
+                </div>
+                <div class="cs-card-white">
+                  <span class="cs-card-kicker">College Ecosystem</span>
+                  <h3 class="cs-card-title">Cross-department reach</h3>
+                  <ul class="cs-list" style="margin-bottom: 0;">
+                    <li>Stronger student-to-student collaboration</li>
+                    <li>Improved visibility of student initiatives</li>
+                    <li>Centralized collaboration environment</li>
+                    <li>Better awareness of campus opportunities</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- 17: Advantages -->
+            <article id="advantages" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">17</span>
+                <h2 class="cs-section-title">What Makes LetJoin Useful?</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  Practical strengths grounded in how the platform is engineered and operated:
+                </p>
+              </div>
+              <div class="capabilities-grid">
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>College-focused ecosystem scoped to SKCET</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Institutional <code class="cs-code">@skcet.ac.in</code> access control</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Centralized, searchable discovery</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Structured student profiles &amp; hackathon history</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Role-based Team Room workflows</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Privacy-gated Call &amp; WhatsApp connection</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Mobile-first swipeable browsing</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Installable PWA experience</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Persistent in-app notifications</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Structured opportunity categories &amp; expiry</span></div>
+              </div>
+            </article>
+
+            <!-- 18: Development Journey -->
+            <article id="journey" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">18</span>
+                <h2 class="cs-section-title">From Problem to Product</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  The build progressed deliberately from observing campus friction to deploying and validating a complete full-stack system:
+                </p>
+              </div>
+              <ol class="cs-journey-list" style="list-style: none;">
+                <li class="cs-journey-step"><span class="cs-journey-index">01</span><span class="cs-journey-name">Problem Identification</span><span class="cs-journey-note">— Spotting the teammate &amp; opportunity discovery gap on campus</span></li>
+                <li class="cs-journey-step"><span class="cs-journey-index">02</span><span class="cs-journey-name">Requirement Definition</span><span class="cs-journey-note">— Scoping profiles, posts, Team Rooms, privacy, and SKCET-only access</span></li>
+                <li class="cs-journey-step"><span class="cs-journey-index">03</span><span class="cs-journey-name">UX / Flow Design</span><span class="cs-journey-note">— Mobile-first search, category tabs, and horizontal discovery rows</span></li>
+                <li class="cs-journey-step"><span class="cs-journey-index">04</span><span class="cs-journey-name">Database &amp; Architecture</span><span class="cs-journey-note">— Neon PostgreSQL schema, constraints, GIN/partial indexes, Express 5 API</span></li>
+                <li class="cs-journey-step"><span class="cs-journey-index">05</span><span class="cs-journey-name">Authentication</span><span class="cs-journey-note">— Supabase Auth with server-side verification &amp; @skcet.ac.in gate</span></li>
+                <li class="cs-journey-step"><span class="cs-journey-index">06</span><span class="cs-journey-name">Core Features</span><span class="cs-journey-note">— Onboarding, profiles, search/filters, Invites &amp; Interested posts</span></li>
+                <li class="cs-journey-step"><span class="cs-journey-index">07</span><span class="cs-journey-name">Collaboration Features</span><span class="cs-journey-note">— Team Rooms, role counts, transactional join requests, direct Connect</span></li>
+                <li class="cs-journey-step"><span class="cs-journey-index">08</span><span class="cs-journey-name">Notifications</span><span class="cs-journey-note">— Persistent in-app alerts with unread badges and deduplication</span></li>
+                <li class="cs-journey-step"><span class="cs-journey-index">09</span><span class="cs-journey-name">Security Validation</span><span class="cs-journey-note">— IDOR checks, row locking, rate limits, privacy mappers, safe SW cache</span></li>
+                <li class="cs-journey-step"><span class="cs-journey-index">10</span><span class="cs-journey-name">Testing</span><span class="cs-journey-note">— Automated unit, Team Room, concurrency, and E2E integration suites</span></li>
+                <li class="cs-journey-step"><span class="cs-journey-index">11</span><span class="cs-journey-name">Deployment</span><span class="cs-journey-note">— Vercel SPA + serverless /api deployment at www.letjoin.online</span></li>
+                <li class="cs-journey-step"><span class="cs-journey-index">12</span><span class="cs-journey-name">College / HOD Demonstration</span><span class="cs-journey-note">— Prepared and audited for academic review and real student walkthrough</span></li>
+              </ol>
+            </article>
+
+            <!-- 19: What I Learned -->
+            <article id="learnings" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">19</span>
+                <h2 class="cs-section-title">What I Learned Building LetJoin</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  Building LetJoin pushed me beyond simple UI work and forced me to think through system integrity and real user constraints:
+                </p>
+              </div>
+              <ol class="cs-ordered-list">
+                <li><span class="cs-ordered-num">01</span><span><strong>Designing for real users:</strong> Removing friction matters more than piling on extra features—students just want clarity and fast ways to connect.</span></li>
+                <li><span class="cs-ordered-num">02</span><span><strong>Converting real-world friction into software requirements:</strong> Translating informal campus behavior into concrete lifecycles like <code class="cs-code">DRAFT</code>, <code class="cs-code">OPEN</code>, <code class="cs-code">FULL</code>, and <code class="cs-code">CLOSED</code>.</span></li>
+                <li><span class="cs-ordered-num">03</span><span><strong>Access-controlled systems:</strong> Enforcing domain restrictions, ownership checks, and privacy visibility on the server—never trusting client checks alone.</span></li>
+                <li><span class="cs-ordered-num">04</span><span><strong>Relational &amp; JSONB data modeling:</strong> Combining strict relational tables and foreign keys with indexed JSONB arrays for flexible skills and interests.</span></li>
+                <li><span class="cs-ordered-num">05</span><span><strong>Mobile-first design discipline:</strong> Designing swipeable rows, bottom navigation, and filter drawers so the app feels comfortable on phone screens first.</span></li>
+                <li><span class="cs-ordered-num">06</span><span><strong>Managing notifications &amp; state:</strong> Keeping unread counts, deduplication, and read states consistent across views and refreshes.</span></li>
+                <li><span class="cs-ordered-num">07</span><span><strong>Thinking about security early:</strong> Accounting for IDOR risks, raw phone exposure, rate limits, and service-worker caching before deployment.</span></li>
+                <li><span class="cs-ordered-num">08</span><span><strong>Testing beyond the happy path:</strong> Writing automated tests specifically for invalid inputs, unauthorized edits, double-clicks, and concurrent approvals.</span></li>
+                <li><span class="cs-ordered-num">09</span><span><strong>Designing for a real college environment:</strong> Considering shared campus NAT IPs during rate limiting and institutional email rules during onboarding.</span></li>
+                <li><span class="cs-ordered-num">10</span><span><strong>Balancing usability with technical constraints:</strong> Tuning PostgreSQL pooling for serverless bursts while keeping latency predictable and errors understandable.</span></li>
+              </ol>
+            </article>
+
+            <!-- 20: Current Status -->
+            <article id="status" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">20</span>
+                <h2 class="cs-section-title">Current Status</h2>
+              </header>
+              <div class="cs-status-box">
+                <div class="project-detail-prose">
+                  <p>
+                    LetJoin has progressed beyond a static prototype and is deployed at <strong><a href="https://www.letjoin.online/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">www.letjoin.online</a></strong>. Implemented capabilities include institutional <code class="cs-code">@skcet.ac.in</code> authentication (email/password and Google OAuth), mandatory onboarding, student profiles, Invites and Interested posts, role-based Team Rooms with transactional join requests, debounced search and multi-parameter filtering, privacy-gated Call/WhatsApp Connect actions, persistent in-app notifications, PWA installation with safe static caching, and automated security/concurrency test coverage.
+                  </p>
+                  <p>
+                    <strong>Current boundary:</strong> Access is restricted to SKCET students (<code class="cs-code">@skcet.ac.in</code>). While browser notification permission, service worker push listeners, and subscription storage are wired up, server-side Web Push (VAPID) dispatch is not yet enabled—notifications currently operate in-app inside PostgreSQL.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- 21: Future Scope -->
+            <article id="future-scope" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">21</span>
+                <h2 class="cs-section-title">Future Scope</h2>
+              </header>
+              <div class="cs-future-box">
+                <span class="cs-future-badge">Future Possibilities · Not Yet Implemented</span>
+                <div class="project-detail-prose">
+                  <p>
+                    The following ideas represent potential future directions and are <strong>not</strong> part of the currently implemented platform:
+                  </p>
+                  <ul class="cs-list" style="margin-bottom: 0;">
+                    <li>Expanding multi-tenant institutional support beyond SKCET</li>
+                    <li>Completing server-side Web Push (VAPID) delivery alongside in-app alerts</li>
+                    <li>More advanced opportunity discovery and categorization workflows</li>
+                    <li>Richer team management capabilities after a team reaches full capacity</li>
+                    <li>Expanded collaboration workflows inside active Team Rooms</li>
+                    <li>More granular notification preference controls</li>
+                    <li>Privacy-respecting engagement analytics for understanding campus collaboration</li>
+                    <li>Additional college-specific capabilities tailored to departments and clubs</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- 22: Impact -->
+            <article id="impact" class="cs-section reveal-on-scroll">
+              <header class="cs-section-header">
+                <span class="cs-section-num">22</span>
+                <h2 class="cs-section-title">Impact</h2>
+              </header>
+              <div class="project-detail-prose">
+                <p>
+                  From an engineering and portfolio perspective, LetJoin demonstrates turning a concrete problem inside a real college ecosystem into a deployed, tested software product across the full stack:
+                </p>
+              </div>
+              <div class="capabilities-grid">
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Product thinking &amp; problem framing</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Mobile-first UX &amp; interaction design</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Full-stack TypeScript development</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Relational &amp; JSONB database design</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Authentication &amp; institutional gating</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Ownership &amp; privacy access control</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Security, IDOR &amp; concurrency testing</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>PWA packaging &amp; safe caching</span></div>
+                <div class="capability-item"><span class="capability-bullet" aria-hidden="true">—</span><span>Production serverless deployment</span></div>
+              </div>
+            </article>
+
+            <!-- Final CTA -->
+            <div class="cs-final-cta reveal-on-scroll">
+              <span class="cs-final-cta-kicker">LET’S EXPLORE LETJOIN</span>
+              <h2 class="cs-final-cta-title">See the platform in action</h2>
+              <p class="cs-final-cta-text">
+                Explore the platform and see how LetJoin brings student collaboration, teammate discovery, and opportunities into one focused experience.
+              </p>
+              <div class="cs-final-cta-actions">
+                <a href="https://www.letjoin.online/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-primary"
+                   aria-label="Visit LetJoin website (opens in new tab)">
+                  <span>Visit LetJoin</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a href="projects.html" class="btn-secondary" aria-label="Back to Projects">
+                  <span>Back to Projects</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Sticky Sidebar: Project Summary & Case Study Index -->
+          <aside class="project-detail-sidebar cs-sidebar" aria-label="Project Summary and Navigation">
+            <div class="project-detail-card">
+              <h3 class="project-detail-card-title">Project Summary</h3>
+              <div class="project-facts-list">
+                <div class="project-fact-item">
+                  <span class="fact-label">Index</span>
+                  <span class="fact-value">01</span>
+                </div>
+                <div class="project-fact-item">
+                  <span class="fact-label">Project</span>
+                  <span class="fact-value">LetJoin</span>
+                </div>
+                <div class="project-fact-item">
+                  <span class="fact-label">Builder</span>
+                  <span class="fact-value">Rejiesh Ashwanth</span>
+                </div>
+                <div class="project-fact-item">
+                  <span class="fact-label">Category</span>
+                  <span class="fact-value">Collaboration Platform</span>
+                </div>
+                <div class="project-fact-item">
+                  <span class="fact-label">Target Ecosystem</span>
+                  <span class="fact-value">SKCET (<code class="cs-code">@skcet.ac.in</code>)</span>
+                </div>
+                <div class="project-fact-item">
+                  <span class="fact-label">Frontend</span>
+                  <span class="fact-value">React 19 · Vite · Tailwind v4 (PWA)</span>
+                </div>
+                <div class="project-fact-item">
+                  <span class="fact-label">Backend &amp; Auth</span>
+                  <span class="fact-value">Express 5 · Supabase Auth</span>
+                </div>
+                <div class="project-fact-item">
+                  <span class="fact-label">Database</span>
+                  <span class="fact-value">Neon PostgreSQL (<code class="cs-code">pg</code>)</span>
+                </div>
+                <div class="project-fact-item">
+                  <span class="fact-label">Hosting</span>
+                  <span class="fact-value">Vercel</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-detail-card">
+              <h3 class="project-detail-card-title">Links</h3>
+              <div class="project-detail-links">
+                <a href="https://www.letjoin.online/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-product-overview"
+                   style="width: 100%; box-sizing: border-box;"
+                   aria-label="Visit LetJoin website (opens in new tab)">
+                  <span>Visit LetJoin</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a href="projects.html"
+                   class="btn-product-live"
+                   aria-label="Back to Projects">
+                  <span>Back to Projects →</span>
+                </a>
+              </div>
+            </div>
+
+            <nav class="project-detail-card cs-toc-card" aria-label="On this page">
+              <h3 class="project-detail-card-title">On This Page</h3>
+              <ul class="cs-toc-list">
+                <li><a href="#overview">Project Overview</a></li>
+                <li><a href="#why-built">Why I Built LetJoin</a></li>
+                <li><a href="#problem">Problem &amp; Solution</a></li>
+                <li><a href="#audience">Who It’s For</a></li>
+                <li><a href="#features">Core Features (01–09)</a></li>
+                <li><a href="#user-flow">User Flow &amp; Structure</a></li>
+                <li><a href="#architecture">Technical Architecture</a></li>
+                <li><a href="#data-model">Database / Data Model</a></li>
+                <li><a href="#auth">Auth &amp; Access Control</a></li>
+                <li><a href="#security">Security &amp; Reliability</a></li>
+                <li><a href="#testing">Testing &amp; Validation</a></li>
+                <li><a href="#design-decisions">Design Decisions</a></li>
+                <li><a href="#benefits">Benefits &amp; Advantages</a></li>
+                <li><a href="#journey">Journey &amp; Learnings</a></li>
+                <li><a href="#status">Status &amp; Future Scope</a></li>
+              </ul>
+            </nav>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <span>© <span id="current-year">2026</span> Rejiesh Ashwanth.</span>
+        <span aria-hidden="true">·</span>
+        <span>Co-founder &amp; Indian Entrepreneur</span>
+      </div>
+      <div class="footer-right">
+        <a href="#site-header" class="back-to-top-btn" aria-label="Scroll back to top">
+          <span>Back to Top</span>
+          <span aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
